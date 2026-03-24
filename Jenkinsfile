@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git 'https://github.com/anandritishaa07/fullstack_devops.git'
+                git branch: 'main', url: 'https://github.com/anandritishaa07/fullstack_devops.git'
             }
         }
 
